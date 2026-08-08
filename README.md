@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi 👋 I'm Ariful Islam
 
-<!--
-**arifulislam50/arifulislam50** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
 
-Here are some ideas to get you started:
+📱 Flutter Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💙 Dart Programmer
+
+🔥 Firebase
+
+🌐 REST API
+
+📚 Currently Learning Node.js & MongoDB
+
+---
+
+## 🛠 Tech Stack
+
+- Flutter
+- Dart
+- Firebase
+- SQLite
+- REST API
+- Git
+- GitHub
+- VS Code
+- Android Studio
+- Postman
+
+---
+
+## 📫 Contact
+
+📧 Email: mmdariful781@gmail.com
+
+---
+
+⭐ Thanks for visiting my GitHub Profile!
